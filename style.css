@@ -16,6 +16,7 @@ h2  {
 
     animation: fadeIn 5s ease-in;
     color:yellow;
+    opacity: 0.85;
 
 }
 
@@ -136,3 +137,16 @@ color: white
 }
 
 
+#welcome-message {
+
+    color: blue;
+    font-size: 20px;
+    text-align: center;
+    opacity: 0;
+
+} 
+
+#welcome-message.show {
+    animation:fadeIn 2s ease-in forwards;
+
+}
