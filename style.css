@@ -218,3 +218,68 @@ h6  {
 }
 
 
+/* Mobile phone and tablet adjustments */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        padding: 8px;
+    }
+
+    .journey {
+        margin: 30px 10px;
+    }
+
+    .journey-track {
+        width: 100%;
+        height: 150px;
+    }
+
+    .car {
+        font-size: 30px;
+    }
+
+    .road {
+        height: 10px;
+    }
+
+    .gallery-image {
+        width: 85%;
+    }
+}
+
+
+
